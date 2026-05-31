@@ -1,0 +1,17 @@
+{
+  "target_1h": {
+    "MAE_hPa": 0.323,
+    "RMSE_hPa": 0.576,
+    "MAPE_%": 0.0321
+  },
+  "target_3h": {
+    "MAE_hPa": 0.531,
+    "RMSE_hPa": 0.811,
+    "MAPE_%": 0.0526
+  },
+  "target_6h": {
+    "MAE_hPa": 0.917,
+    "RMSE_hPa": 1.338,
+    "MAPE_%": 0.0909
+  }
+}

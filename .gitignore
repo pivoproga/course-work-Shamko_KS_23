@@ -1,0 +1,17 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Данные (генерируются через update_data.py)
+grodno_data/
+
+# Рабочие файлы
+subscribers.json
+
+# Временные версии модели (оставляем только lstm_model/)
+lstm_model_v2/
+lstm_model_v3/
+lstm_model_best/
